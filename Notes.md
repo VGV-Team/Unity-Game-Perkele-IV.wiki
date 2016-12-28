@@ -1,0 +1,3 @@
+Set NavAgent priority to avoid object bumping around when colliding. (Lower priority can't be moved by object with a higher one iirc)
+
+Enemy visibility raycasting works from their 'collider.y - <constant>'. This may not be ideal. This is because models are conviniently set up so that y=0 means they are nicely on the ground...
