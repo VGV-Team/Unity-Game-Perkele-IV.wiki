@@ -14,6 +14,10 @@ menu system
 
 trigger mechanics for spawning enemies
 
+more models and objects
+
+create terrain and world/level
+
 
 
 ## Done:
