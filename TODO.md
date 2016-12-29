@@ -1,5 +1,7 @@
 ## TODO:
 
+# Comment all appropriate functions with /// which will then generate XML, or at least write a comment
+
 Later, add AnimationEvent system for basic attack impact (and/or other abilities)
 
 should we click for basic attack? - PlayerScript
