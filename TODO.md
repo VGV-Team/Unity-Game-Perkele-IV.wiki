@@ -12,6 +12,8 @@ selectable abilities system
 
 menu system
 
+trigger mechanics for spawning enemies
+
 
 
 ## Done:
