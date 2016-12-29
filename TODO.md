@@ -6,6 +6,12 @@ should we click for basic attack? - PlayerScript
 
 remove player hover
 
+bigger raycasting box
+
+selectable abilities system
+
+menu system
+
 
 
 ## Done:
