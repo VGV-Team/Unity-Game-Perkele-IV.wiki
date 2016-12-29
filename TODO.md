@@ -20,7 +20,7 @@ create terrain and world/level
 
 if player die then we need to clear target reference from other characters/check for null when executing code
 
-
+first set of object from disabled to enabled via button will not work
 
 ## Done:
 
