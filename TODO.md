@@ -6,6 +6,8 @@ Later, add AnimationEvent system for basic attack impact (and/or other abilities
 
 should we click for basic attack? - PlayerScript
 
+auto attack is clunky and moving for a minimum range is sometimes not registered 
+
 remove player hover
 
 bigger raycasting box
