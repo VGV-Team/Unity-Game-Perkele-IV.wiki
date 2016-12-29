@@ -20,11 +20,12 @@ more models and objects
 
 create terrain and world/level
 
-if player die then we need to clear target reference from other characters/check for null when executing code
-
 change HP, shield,.. variables from int to float
 
+
 ## Done:
+
+if player die then we need to clear target reference from raycasting DONE
 
 selectable abilities system DONE
 
