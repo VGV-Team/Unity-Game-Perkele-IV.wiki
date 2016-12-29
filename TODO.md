@@ -12,8 +12,6 @@ remove player hover
 
 bigger raycasting box
 
-selectable abilities system
-
 menu system
 
 trigger mechanics for spawning enemies
@@ -24,11 +22,13 @@ create terrain and world/level
 
 if player die then we need to clear target reference from other characters/check for null when executing code
 
-first set of object from disabled to enabled via button will not work
-
 change HP, shield,.. variables from int to float
 
 ## Done:
+
+selectable abilities system DONE
+
+first set of object from disabled to enabled via button will not work DONE
 
 remove click collisions from dead units DONE
 
