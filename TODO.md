@@ -18,6 +18,8 @@ more models and objects
 
 create terrain and world/level
 
+if player die then we need to clear target reference from other characters/check for null when executing code
+
 
 
 ## Done:
