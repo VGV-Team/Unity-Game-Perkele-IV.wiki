@@ -24,6 +24,8 @@ if player die then we need to clear target reference from other characters/check
 
 first set of object from disabled to enabled via button will not work
 
+change HP, shield,.. variables from int to float
+
 ## Done:
 
 remove click collisions from dead units DONE
