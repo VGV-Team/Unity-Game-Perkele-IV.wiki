@@ -20,6 +20,7 @@ create terrain and world/level
 
 change HP, shield,.. variables from int to float
 
+abilities should check for equipped items and current skills
 
 ## Done:
 
