@@ -9,9 +9,7 @@ leveling and skill leveling
 
 loot drop
 
-non combat abilities
-
-ranged abilities
+non combat abilities and ranged abilities
 
 ##MEDIUM
 menu system
