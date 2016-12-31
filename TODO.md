@@ -20,11 +20,11 @@ more models
 
 animations
 
-different items equiped
+Equipping of items
 
-chest scrap system / currency
+chest scrap system
 
-
+change HP, shield,.. variables from int to float
 
 
 ##LOW
@@ -32,36 +32,23 @@ character conversation system
 
 shop system
 
+currency
 
-
-
-
-
-
-
-## Minor Notes
-
-Later, add AnimationEvent system for basic attack impact (and/or other abilities)
-
-should we click for basic attack? - PlayerScript
-
-auto attack is clunky and moving for a minimum range is sometimes not registered 
-
-remove player hover
-
-bigger raycasting box
-
-menu system
+AnimationEvent system for basic attack impact (and/or other abilities)
 
 trigger mechanics for spawning enemies
 
-more models and objects
-
-create terrain and world/level
-
-change HP, shield,.. variables from int to float
-
 abilities should check for equipped items and current skills
+
+bigger raycasting box
+
+auto attack is clunky and moving for a minimum range is sometimes not registered 
+
+
+
+## Question:
+should we click for basic attack? - PlayerScript
+
 
 ## Done:
 
