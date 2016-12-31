@@ -1,4 +1,47 @@
-## TODO:
+# TODO:
+
+##HIGH
+inventory system
+
+weapon selection
+
+leveling and skill leveling
+
+loot drop
+
+non combat abilities
+
+ranged abilities
+
+##MEDIUM
+menu system
+
+world map 
+
+more models
+
+animations
+
+different items equiped
+
+chest scrap system / currency
+
+
+
+
+##LOW
+character conversation system
+
+shop system
+
+
+
+
+
+
+
+
+## Minor Notes
 
 Later, add AnimationEvent system for basic attack impact (and/or other abilities)
 
