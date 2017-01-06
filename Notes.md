@@ -5,3 +5,7 @@ Every variable entering to the function should be checked for valid data, before
 Set NavAgent priority to avoid object bumping around when colliding. (Lower priority can't be moved by object with a higher one iirc)
 
 Enemy visibility raycasting works from their 'collider.y - <constant>'. This may not be ideal. This is because models are conviniently set up so that y=0 means they are nicely on the ground...
+
+#### Item equipping
+
+Right now, right hand has a "TemplateSword" object (besides noraml "Sword") that holds the base/default transform offsets for the sword. When it Equip button is press the EquipItem(Item) method is called inside PlayerScript. The script sanitizes the item (removes colliders etc.), finds the currently equipped Sword, renames it to SwordOLD (TODO: delete), copies transform values from TemplateSword to the new Sword, disables old sword and finally enables the new sword.
