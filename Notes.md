@@ -8,4 +8,4 @@ Enemy visibility raycasting works from their 'collider.y - <constant>'. This may
 
 #### Item equipping
 
-Right now, right hand has a "TemplateSword" object (besides noraml "Sword") that holds the base/default transform offsets for the sword. When it Equip button is press the EquipItem(Item) method is called inside PlayerScript. The script sanitizes the item (removes colliders etc.), finds the currently equipped Sword, renames it to SwordOLD (TODO: delete), copies transform values from TemplateSword to the new Sword, disables old sword and finally enables the new sword.
+Right now, right hand has a "TemplateSword" object (besides normal "Sword") that holds the base/default transform offsets for the sword. When the Equip button is pressed the EquipItem(Item) method is called inside PlayerScript. The script sanitizes the item (removes colliders etc.), finds the currently equipped Sword, renames it to SwordOLD (TODO: delete), copies transform values from TemplateSword to the new Sword, disables old sword and finally enables the new sword. There are also some offsets hardcoded in the method for better sword positioning.
